@@ -1,0 +1,20 @@
+{
+    "folders": [
+        {
+            "path": "."
+        }
+    ],
+    "settings": {
+        "java.configuration.updateBuildConfiguration": "automatic",
+        "java.configuration.runtimes": [
+            {
+                "name": "JavaSE-17",
+                "path": "/usr/lib/jvm/java-17-openjdk-amd64",
+                "default": true
+            }
+        ],
+        "java.jdt.ls.java.home": "/usr/lib/jvm/java-17-openjdk-amd64",
+        "java.home": "/usr/lib/jvm/java-17-openjdk-amd64",
+        "java.compile.nullAnalysis.mode": "automatic"
+    }
+}

@@ -1,0 +1,97 @@
+{
+  "expo": {
+    "name": "my-firebase-expo-app",
+    "slug": "my-firebase-expo-app-diego",
+    "owner": "diegoreto",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "myapp",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSBluetoothAlwaysUsageDescription": "Esta aplicación usa Bluetooth para detectar dispositivos y registrar control de acceso",
+        "NSBluetoothPeripheralUsageDescription": "Esta aplicación usa Bluetooth para detectar dispositivos y registrar control de acceso",
+        "UIBackgroundModes": [
+          "bluetooth-central",
+          "bluetooth-central",
+          "bluetooth-central",
+          "bluetooth-central"
+        ]
+      },
+      "bundleIdentifier": "com.lereles.app"
+    },
+    "android": {
+      "googleServicesFile": "./app/google-services.json",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.lereles.app",
+      "permissions": [
+        "android.permission.BLUETOOTH",
+        "android.permission.BLUETOOTH_ADMIN",
+        "android.permission.BLUETOOTH_SCAN",
+        "android.permission.BLUETOOTH_CONNECT",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff"
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/images/icon.png",
+          "color": "#ffffff",
+          "mode": "production"
+        }
+      ],
+      [
+        "@react-native-firebase/app",
+        {
+          "android": {
+            "googleServicesFile": "./app/google-services.json"
+          }
+        }
+      ],
+      [
+        "react-native-ble-plx",
+        {
+          "isBackgroundEnabled": true,
+          "modes": [
+            "central"
+          ],
+          "bluetoothAlwaysPermission": "Permite a la aplicación detectar dispositivos Bluetooth para el control de acceso"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "1528769c-60c6-4491-86d8-371ef5f52a8c"
+      }
+    }
+  }
+}

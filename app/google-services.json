@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "408593539020",
+    "firebase_url": "https://reactaccess-b345d-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "reactaccess-b345d",
+    "storage_bucket": "reactaccess-b345d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:408593539020:android:3a3d493bb690b0ac284769",
+        "android_client_info": {
+          "package_name": "com.lereles.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7ASK9TKKLXWhw2C85YVAkIzk1zB1dR08"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

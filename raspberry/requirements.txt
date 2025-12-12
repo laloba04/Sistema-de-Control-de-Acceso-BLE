@@ -1,0 +1,10 @@
+# requirements.txt for Raspberry Pi BLE Attendance System
+
+# Firebase
+firebase-admin>=5.0.0
+
+# BLE scanning
+bluepy>=1.3.0
+
+# Utils
+python-dateutil>=2.8.2

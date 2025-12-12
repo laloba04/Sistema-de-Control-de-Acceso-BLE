@@ -1,0 +1,33 @@
+import { initializeApp } from 'firebase/app';
+import { initializeAuth} from 'firebase/auth';
+import { getFirestore } from 'firebase/firestore';
+import AsyncStorage from '@react-native-async-storage/async-storage';
+import { getReactNativePersistence } from '@firebase/auth/dist/rn/index.js';
+// Your web app's Firebase configuration
+const firebaseConfig = {
+    apiKey: "AIzaSyC26XiWrBEE2_5IWI7-CtNoxEro19_YwU8",
+    authDomain: "reactaccess-b345d.firebaseapp.com",
+    databaseURL: "https://reactaccess-b345d-default-rtdb.europe-west1.firebasedatabase.app",
+    projectId: "reactaccess-b345d",
+    storageBucket: "reactaccess-b345d.firebasestorage.app",
+    messagingSenderId: "408593539020",
+    appId: "1:408593539020:web:00d442e88a11e526284769",
+    measurementId: "G-CYGQ0ET4R7"
+};
+
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
+
+// Initialize Auth with AsyncStorage persistence
+const auth = initializeAuth(app, {
+  persistence: getReactNativePersistence(AsyncStorage)
+});
+
+const db = getFirestore(app);
+
+// Log initialization for debugging
+console.log("Firebase initialized successfully");
+console.log("Firebase auth:", auth ? "CONFIGURED" : "FAILED");
+console.log("Firebase Firestore:", db ? "CONFIGURED" : "FAILED");
+
+export { auth, db };
